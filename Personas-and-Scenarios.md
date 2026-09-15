@@ -47,6 +47,8 @@ Doesn't care about the money.
 
 
 Scenarios
+
+
 Adam’s cat has come down with a mysterious illness. As a college student, he does not have enough money to buy the necessary medicine. He wonders if there is any way he can get some quick cash to be able to get the medicine his cat needs.
 
 
