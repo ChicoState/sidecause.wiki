@@ -1,6 +1,7 @@
 Personas
 
 <img width="521" height="517" alt="Screenshot 2026-09-15 151939" src="https://github.com/user-attachments/assets/212309a4-a414-4cba-8275-7e7ea11d66bf" />
+
 Adam
 20 years old 
 University Student
@@ -13,6 +14,7 @@ Do well in classes
 
 
 <img width="480" height="731" alt="Screenshot 2026-09-15 152123" src="https://github.com/user-attachments/assets/1d574853-7159-4e1c-b7ee-d4590fa93c5f" />
+
 Ralph
 45 years old
 Manager at local Target
@@ -25,6 +27,7 @@ Get neighborhood clean
 
 
 <img width="382" height="252" alt="Screenshot 2026-09-15 152218" src="https://github.com/user-attachments/assets/79b48e54-b801-4d7a-866c-983bbceeed3b" />
+
 Susie
 26 years old
 Self employed 
