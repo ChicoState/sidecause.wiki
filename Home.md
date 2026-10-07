@@ -12,7 +12,7 @@ We want to create a hub where people can post their community service issues. Th
 
 # User-Centered Design Artifacts
 
-* [Personas and Scenarios](personas/)
+* [Personas and Scenarios](Personas-and-Scenarios/)
 * [Sketches and Diagrams](sketches/)
 * [Wireframes](#) - Coming Soon
 * [Prototype](#) - Coming Soon
