@@ -1,1 +1,0 @@
-[[text](url)](https://github.com/ChicoState/sidecause/wiki/Personas-and-Scenarios)
