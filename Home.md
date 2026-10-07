@@ -19,8 +19,6 @@ We want to create a hub where people can post their community service issues. Th
 
 # Phase I: Analyzing Users, Competitors, and Initial Designs
 
-# Phase I: Analyzing Users, Competitors, and Initial Designs
-
 ## Introduction
 
 !!! Describe the general problem that the project is trying to solve and the focus of this interval of work !!!
