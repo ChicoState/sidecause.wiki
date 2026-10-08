@@ -23,7 +23,7 @@ We want to create a hub where people can post their community service issues. Th
 
 !!!Put phase I Executive Summary here!!!
 
-[Full phase I report](Phase-I:-Analyzing-Users,-Competitors,-and-Initial-Designs/)
+[Full phase I report](Phase-I-Analyzing-Users-Competitors-and-Initial-Designs/)
 
 # Phase II: Refining interaction and designing wireframes
 
