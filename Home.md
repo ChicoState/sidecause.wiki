@@ -19,6 +19,9 @@ We want to create a hub where people can post their community service issues. Th
 
 # Phase I: Analyzing Users, Competitors, and Initial Designs
 
+**Executive Summary**
+
+!!!Put phase I Executive Summary here!!!
 
 [Full phase I report](phaseI/)
 
