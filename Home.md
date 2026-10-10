@@ -20,8 +20,6 @@ SideCause is a hub where people can post community service tasks, offering money
 **Executive Summary**
 
 
-# Executive Summary - Sprint One
-
 Initial research and design concentrated on how SideCause will connect people looking for jobs with people who want jobs done. Sprint one then shifted toward building the core screens and account flow of a web-based community post board.
 
 - **Competitive analysis** of Craigslist, Facebook Marketplace, and JustServe revealed a niche to fill:
