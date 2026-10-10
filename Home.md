@@ -4,8 +4,8 @@ SideCause is a hub where people can post community service tasks, offering money
 
 ## UX Team Members
 
-* **Elijah Coleman https://github.com/EscGit/ux-Elijah#elijahs-ux-journal** - Created User story 5
-* **Jasper Eerkens (!!!URL to Person B's published UX journal!!!)** - Phase 1 Report
+* **Elijah Coleman https://github.com/EscGit/ux-Elijah#elijahs-ux-journal** - Created User story 5, Created User story 31, Phase 1 executive summary, Wiki Home page, Personas and Scenarios, Team Agreement and Planning, Competitive Analysis, Heuristic Evaluation, Design convergence, Getting started with wireframes, Second Sprint Planning, Sketches and Diagrams 
+* **Jasper Eerkens github.com/j4sperneedshelp/ux-jasper** - Phase 1 Report, Personas and Scenarios, Team Agreement and Planning, Competitive Analysis, Heuristic Evaluation, Design convergence, Divergent sketch 
 * **[!!!Person C name!!!](!!!URL to Person C's published UX journal!!!)** - !!!List of Person C's primary contributions!!!
 
 # User-Centered Design Artifacts
