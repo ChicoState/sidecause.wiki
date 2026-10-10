@@ -19,7 +19,6 @@ SideCause is a hub where people can post community service tasks, offering money
 
 **Executive Summary**
 
-# Executive Summary - Sprint One
 
 Sprint one concentrated on establishing the foundation of SideCause as a web-based community post board, shifting the original goal of filtering tasks toward building the core screens and account flow first.
 
