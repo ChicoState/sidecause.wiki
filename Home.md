@@ -20,8 +20,22 @@ SideCause is a hub where people can post community service tasks, offering money
 **Executive Summary**
 
 
-Sprint one concentrated on establishing the foundation of SideCause as a web-based community post board, shifting the original goal of filtering tasks toward building the core screens and account flow first.
+# Executive Summary - Sprint One
 
+Initial research and design concentrated on how SideCause will connect people looking for jobs with people who want jobs done. Sprint one then shifted toward building the core screens and account flow of a web-based community post board.
+
+- **Competitive analysis** of Craigslist, Facebook Marketplace, and JustServe revealed a niche to fill:
+  - Craigslist: dated, unintuitive interface for navigating listing categories
+  - Craigslist and Facebook Marketplace: no way to filter jobs by type
+  - JustServe: can sort jobs by type, but only targets unpaid volunteer work, which may limit the number of interested users
+  - Each competitor was scored out of ten based on strengths, weaknesses, and cost to users (all were free)
+- **Personas and scenarios** reflect insights into who will use SideCause and why:
+  - Some users want to work on projects they are passionate about (such as increasing greenery in their neighborhood), not just earn money
+  - University students may not have the means to travel far, so filtering by distance is important
+- **Design sketches** illustrate how users move through menus to filter jobs:
+  - Sketches helped settle the placement of filtering and sorting options
+  - The Filter option should be its own menu on the main page, not hidden inside another menu
+  - Putting it on the main page reduces friction, since target users are likely to use it often
 - **Current app progress** shows the visual foundation is in place:
   - Web page (not a native app) confirmed as the format
   - Landing page built with a "How it works" flow (Post a Quest, Accept a Quest, Level Up)
@@ -39,10 +53,13 @@ Sprint one concentrated on establishing the foundation of SideCause as a web-bas
   - Focus shifted to login and account creation working end-to-end
   - Focus shifted to post creation and interaction on the post page
   - Completed work will be documented retroactively as additional user stories
+- **Caveats** limit how far these findings can be generalized:
+  - The UX team has only two members, so decisions on competitor ratings, personas, and design came from a very small sample and may have missed user types or design elements
+  - Smaller competitors may exist that were not found during the analysis
 - **Next steps:**
   - Send screenshots of each app page to Slack so the Figma wireframe can be updated to match the current build
   - Write two or three user stories covering work already built, plus one new story for "create a post"
-  - Return to browse, search, and filter functionality in a future sprint
+  - Return to browse, search, and filter functionality in a future sprint, prioritizing filtering by job type and distance
 
 [Full phase I report](Phase-I-Analyzing-Users-Competitors-and-Initial-Designs/)
 
