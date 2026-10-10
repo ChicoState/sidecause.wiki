@@ -1,7 +1,4 @@
 
-# Sketches
-
-
 **Divergent sketch**<img width="1170" height="1241" alt="original-596393C1-4A9E-42DC-A568-291549155118" src="https://github.com/user-attachments/assets/c9fb4070-c88e-4733-9bac-d84a9937b91d" />
 
 The original mock up of SideCause made by Jasper Eerkens using our user story #5 for sprint 1
