@@ -1,4 +1,4 @@
-## Phase II: Refining interaction and designing wireframes
+## Introduction
 
 During this sprint, the usability engineering team focued primarily on creating several wireframes of the application, allowing us to get a better idea of what interaction with the application will actually look and feel like. One of the main strategies we used to gain insight into the usability of our application during this sprint were cognitive walkthroughs, which will be discussed later in this report.
 
