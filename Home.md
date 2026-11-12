@@ -42,23 +42,23 @@ Sprint one combined early UX research with the first build of SideCause, a web-b
 
 **Executive Summary**
 
-Sprint two focused on refining interaction and designing wireframes for **SideCause**, then testing them with cognitive walkthroughs.
+Executive Summary
 
-## Research Findings
+Sprint two combined wireframe design with cognitive walkthroughs to test how users interact with SideCause.
 
-- Two external users completed cognitive walkthroughs for the personas Adam (finding a nearby weekend job) and Ralph (posting a neighborhood cleanup job).
-- Both users hit two blockers: no option to sign up for a job and no "submit post" button.
-- Job listings didn't show pay or distance, and nothing confirmed that a post was created.
-
-## Design Progress
-
-- Wireframes were created to show how interaction with the app will look and feel.
-- Fixes are planned for all issues found. They are surface-level and don't require major technical changes.
-
-## Caveats
-
-- Only two external users took part, and the Susie scenario wasn't tested.
-- The team members are not professional usability engineers, so the wireframes may have made the walkthroughs easier and hidden other issues.
+* Research findings:
+   * Two external users completed walkthroughs for the personas Adam (finding a nearby weekend job) and Ralph (posting a neighborhood cleanup job)
+   * Users found no option to sign up for a job and no "submit post" button
+   * Job listings didn't show pay or distance, so users had to open each listing
+   * Nothing confirmed that a post was created beyond seeing it on the listings page
+* Design progress:
+   * Wireframes created to show how interaction with the app will look and feel
+   * Overall layout was serviceable, but missing features needed for core functionality
+* Planned changes:
+   * Add job sign-up and submit post buttons
+   * Show pay and distance on the listings page and add post confirmation feedback
+   * Fixes are surface-level and don't require major technical changes
+* Caveats: Only two external users and the Susie scenario wasn't tested. The team isn't professionally trained, so wireframes may have made walkthroughs easier and hidden other issues
 
 [Full phase II report](Phase-II-Refining-interaction-and-designing-wireframes/)
 
