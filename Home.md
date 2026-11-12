@@ -44,24 +44,24 @@ Sprint one combined early UX research with the first build of SideCause, a web-b
 
 Sprint two combined wireframe design with cognitive walkthroughs to test how users interact with SideCause.
 
- **Research findings:**
+- **Research findings:**
    - Two external users completed walkthroughs for the personas Adam (finding a nearby weekend job) and Ralph (posting a neighborhood cleanup job)
    - Users found no option to sign up for a job and no "submit post" button
    - Job listings didn't show pay or distance, so users had to open each listing
    - Nothing confirmed that a post was created beyond seeing it on the listings page
 
- **Design progress:**
+- **Design progress:**
    - Wireframes created to show how interaction with the app will look and feel
    - Overall layout was serviceable, but missing features needed for core functionality
 
- **Planned changes:**
+- **Planned changes:**
    - Add job sign-up and submit post buttons
    - Show pay and distance on the listings page and add post confirmation feedback
    - Fixes are surface-level and don't require major technical changes
 
- **Caveats:** 
+- **Caveats:** 
    - Only two external users and the Susie scenario wasn't tested. 
-   -The team isn't professionally trained, so wireframes may have made walkthroughs easier and hidden other issues
+   - The team isn't professionally trained, so wireframes may have made walkthroughs easier and hidden other issues
 
 [Full phase II report](Phase-II-Refining-interaction-and-designing-wireframes/)
 
