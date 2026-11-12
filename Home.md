@@ -44,7 +44,7 @@ Sprint one combined early UX research with the first build of SideCause, a web-b
 
 !!!Put phase II Executive Summary here!!!
 
-[Full phase II report](Phase-II:-Refining-interaction-and-designing-wireframes/)
+[Full phase II report](Phase-II-Refining-interaction-and-designing-wireframes/)
 
 # Phase III: Prototypes and User Testing
 
