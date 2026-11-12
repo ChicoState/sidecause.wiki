@@ -4,15 +4,15 @@ SideCause is a hub where people can post community service tasks, offering money
 
 ## UX Team Members
 
-* **Elijah Coleman https://github.com/EscGit/ux-Elijah#elijahs-ux-journal** - Created User story 5, Created User story 31, Phase 1 executive summary, Wiki Home page, Personas and Scenarios, Team Agreement and Planning, Competitive Analysis, Heuristic Evaluation, Design convergence, Getting started with wireframes, Second Sprint Planning, Sketches and Diagrams 
-* **Jasper Eerkens https://github.com/j4sperneedshelp/ux-jasper** - Phase 1 Report, Personas and Scenarios, Team Agreement and Planning, Competitive Analysis, Heuristic Evaluation, Design convergence, Divergent sketch 
+* **Elijah Coleman https://github.com/EscGit/ux-Elijah#elijahs-ux-journal** - Created User story 5, Created User story 31, Phase 1 executive summary, Wiki Home page, Personas and Scenarios, Team Agreement and Planning, Competitive Analysis, Heuristic Evaluation, Design convergence, Getting started with wireframes, Second Sprint Planning, Sketches and Diagrams, Planned sprint 2 with software engineering team, Created Login, Create Account, job wireframes, Phase 2 executive summary, wireframe page
+* **Jasper Eerkens https://github.com/j4sperneedshelp/ux-jasper** - Phase 1 Report, Personas and Scenarios, Team Agreement and Planning, Competitive Analysis, Heuristic Evaluation, Design convergence, Divergent sketch, Created user profile page, posts page, and help page wireframes, Planned sprint 3 with software engineering team, Wrote summary report for phase II, 
 
 
 # User-Centered Design Artifacts
 
 * [Personas and Scenarios](Personas-and-Scenarios/)
 * [Sketches and Diagrams](sketches/)
-* [Wireframes](#) - Coming Soon
+* [Wireframes](Sidecause-Wireframes) 
 * [Prototype](#) - Coming Soon
 
 # Phase I: Analyzing Users, Competitors, and Initial Designs
@@ -42,7 +42,6 @@ Sprint one combined early UX research with the first build of SideCause, a web-b
 
 **Executive Summary**
 
-!!!Put phase II Executive Summary here!!!
 
 [Full phase II report](Phase-II-Refining-interaction-and-designing-wireframes/)
 
