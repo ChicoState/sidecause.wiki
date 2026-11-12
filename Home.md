@@ -12,7 +12,7 @@ SideCause is a hub where people can post community service tasks, offering money
 
 * [Personas and Scenarios](Personas-and-Scenarios/)
 * [Sketches and Diagrams](sketches/)
-* [Wireframes](Sidecause-Wireframes) 
+* [Wireframes](UX-Wireframes) 
 * [Prototype](#) - Coming Soon
 
 # Phase I: Analyzing Users, Competitors, and Initial Designs
