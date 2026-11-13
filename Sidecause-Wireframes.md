@@ -3,12 +3,13 @@ This is a wireframe of a user’s profile page. It displays information about a 
 
 <img width="1280" height="832" alt="User Profile Page" src="https://github.com/user-attachments/assets/07a6d71d-4f46-4d50-810c-744cdf0bfa77" />
 
-## Login/Account Creation Page
+## Login Page
 This is the login page. It has text boxes for users to enter their credentials, a create account option for new users, and a log in button. The page also includes a button to take the user to the account creation page.
 
 <img width="1280" height="832" alt="Login Page" src="https://github.com/user-attachments/assets/362e988a-5633-41a5-807f-fbf44d14bcbf" />
 
 
+## Account Creation Page
 This is the account creation page. It has text fields for users to select their username, password, and email address, and a button to create the account. The page also includes button to take the user to the login page.
 
 <img width="1280" height="832" alt="Create Account Page" src="https://github.com/user-attachments/assets/f641a5fd-dd64-4393-9c86-9bac812debb1" />
