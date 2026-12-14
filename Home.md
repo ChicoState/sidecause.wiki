@@ -62,10 +62,6 @@ Sprint two combined wireframe design with cognitive walkthroughs to test how use
 
 [Full phase II report](Phase-II-Refining-interaction-and-designing-wireframes/)
 
-# Phase III: Prototypes and User Testing
-
-**Executive Summary**
-
 # Phase III: Usability Testing with a Functional Prototype
 
 ## Executive Summary
