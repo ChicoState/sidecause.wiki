@@ -68,4 +68,4 @@ Sprint two combined wireframe design with cognitive walkthroughs to test how use
 
 !!!Put phase II Executive Summary here!!!
 
-[Full phase III report](Phase III - Prototypes and User Testing/)
+[Full phase III report](Phase III Prototypes and User Testing/)
