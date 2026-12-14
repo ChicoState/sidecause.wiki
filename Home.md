@@ -4,11 +4,11 @@ SideCause is a hub where people can post community service tasks, offering money
 
 ## UX Team Members
 
-* **Elijah Coleman https://github.com/EscGit/ux-Elijah#elijahs-ux-journal** - Created User story 5, Created User story 31, Phase 1 executive summary, Wiki Home page, Personas and Scenarios, Team Agreement and Planning, Competitive Analysis, Heuristic Evaluation, Design convergence, Getting started with wireframes, Second Sprint Planning, Sketches and Diagrams, Planned sprint 2 with software engineering team, Created Login, Create Account, job wireframes, Phase 2 executive summary, wireframe page
-* **Jasper Eerkens https://github.com/j4sperneedshelp/ux-jasper** - Phase 1 Report, Personas and Scenarios, Team Agreement and Planning, Competitive Analysis, Heuristic Evaluation, Design convergence, Divergent sketch, Created user profile page, posts page, and help page wireframes, Planned sprint 3 with software engineering team, Wrote summary report for phase II, wireframe page
+* **Elijah Coleman https://github.com/EscGit/ux-Elijah#elijahs-ux-journal** - Created User story 5, Created User story 31, Phase 1 executive summary, Wiki Home page, Personas and Scenarios, Team Agreement and Planning, Competitive Analysis, Heuristic Evaluation, Design convergence, Getting started with wireframes, Second Sprint Planning, Sketches and Diagrams, Planned sprint 2 with software engineering team, Created Login, Create Account, job wireframes, Phase 2 executive summary, wireframe page, Helped create prototype, helped moderate two usability tests, wrote Third summary
+* **Jasper Eerkens https://github.com/j4sperneedshelp/ux-jasper** - Phase 1 Report, Personas and Scenarios, Team Agreement and Planning, Competitive Analysis, Heuristic Evaluation, Design convergence, Divergent sketch, Created user profile page, posts page, and help page wireframes, Planned sprint 3 with software engineering team, Wrote summary report for phase II, wireframe page, Wrote full 3rd sprint report, helped moderate four usability tests, Helped create prototype 
 
 
-# User-Centered Design Artifacts
+#User-Centered Design Artifacts
 
 * [Personas and Scenarios](Personas-and-Scenarios/)
 * [Sketches and Diagrams](sketches/)
@@ -68,4 +68,4 @@ Sprint two combined wireframe design with cognitive walkthroughs to test how use
 
 !!!Put phase II Executive Summary here!!!
 
-[Full phase III report](phaseIII/)
+[Full phase III report](Phase III - Prototypes and User Testing/)
