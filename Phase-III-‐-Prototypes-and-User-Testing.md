@@ -1,5 +1,3 @@
-## Phase III - Prototypes and User Testing
-
 ## Introduction
 
 During the third and final sprint, the main focus of the usability team was creating a functional prototype of the application and designing a protocol, which is essentially a list of tasks we think are important parts of the website's functionality. The tasks outlined in the protocol were then completed by testers using our prototype. This allowed us to gain considerably more insight into what works in our application and what doesn't than we would have gained by testing the prototype ourselves.
