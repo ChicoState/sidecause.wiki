@@ -66,6 +66,34 @@ Sprint two combined wireframe design with cognitive walkthroughs to test how use
 
 **Executive Summary**
 
-!!!Put phase II Executive Summary here!!!
+# Phase III: Usability Testing with a Functional Prototype
+
+## Executive Summary
+
+Sprint three focused on building a functional prototype from our wireframes and testing it with a six-task protocol. Six participants completed the tasks and rated ease of use and satisfaction on a 1-5 scale.
+
+* **Research findings:**
+  * Ease of use ranged from 4.17 to 5.0 and satisfaction from 4.33 to 4.83 across tasks
+  * All six users completed Tasks 1, 3, 5, and 6; five of six completed Tasks 2 and 4
+  * The location filter, kept separate from the other filters, tested best (ease of use M = 5.0)
+  * Only one of six users used the filter menu as intended to find an "easy" job; most scrolled and judged difficulty from descriptions
+  * Difficulty ratings weren't shown on the main listings page
+  * Three of six users wanted confirmation that a job was posted successfully
+  * The "sign up" button on job pages made some users think they had to register for the site
+  * Several users looked for their past posts on the posts page rather than the account page
+* **Study design:**
+  * Six tasks: create a listing, find an easy high-paying job, find a nearby job, create an account, find a previous post, and edit username/avatar
+  * The protocol was more summative than formative, since the engineering team's design was nearly final
+* **Planned changes:**
+  * Rename "location" in the filter menu to "distance"
+  * Add a "forgot password" button to the login screen
+  * Add search for a user's previously posted and completed jobs
+  * Swap the "submit" and "back" button placement on the profile settings page and enlarge the settings button
+* **What worked:**
+  * The job posting workflow, the separate location filter, and the general authentication setup
+* **Caveats:**
+  * Small sample (n = 6), so more issues would likely surface with more testers
+  * Neither usability team member is a professional, and the prototype and protocol could be improved
+  * Some feedback reflected prototype limits (no logged-in/logged-out states) rather than the design itself
 
 [Full phase III report](Phase-III-Prototypes-and-User-Testing/)
